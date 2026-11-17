@@ -3,3 +3,8 @@
 .env.*
 !.env.example
 *.log
+
+# CSDM 5 Arcade: generated test page, screenshots, packages
+node_modules/
+test/harness.html
+shots/

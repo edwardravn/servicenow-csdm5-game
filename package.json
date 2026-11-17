@@ -1,0 +1,10 @@
+{
+  "name": "servicenow-csdm5-game",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CSDM 5 Arcade: a training game on the ServiceNow CSDM 5 white paper, as a standalone page and as a ServiceNow UI page backed by script includes.",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node build.js && node test/engine.test.js"
+  }
+}
